@@ -9,3 +9,10 @@ Entry for the make.fun Boost X daily edition `boost-x-daily-20261225-2000`
 each mentioning @makefunai, make.fun, and the edition play code
 `makefun-lychee-tarragon-mushroom`, are listed in `POSTS.json`. Score counts
 only engagement gained after this entry is submitted, so it goes in early.
+
+The validator checks the account and the exact four post IDs for this
+edition. Run it:
+
+```sh
+node main.ts
+```
