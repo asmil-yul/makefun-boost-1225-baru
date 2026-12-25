@@ -59,8 +59,9 @@ for (const id of seen) {
 }
 
 console.log(
-  `OK: ${posts.length} quote posts from @${ACCOUNT} for play code ${PLAY_CODE}`,
+  `OK boost-1225: ${posts.length} quote posts from @${ACCOUNT} verified for play code ${PLAY_CODE}; submitting early so gained engagement counts`,
 );
-for (const id of EXPECTED_IDS) {
-  console.log(` - https://x.com/${ACCOUNT}/status/${id}`);
+for (const [index, id] of EXPECTED_IDS.entries()) {
+  console.log(` quote ${index + 1}/4: https://x.com/${ACCOUNT}/status/${id}`);
 }
+console.log("entry_fee null, entries_made 0 before submit: no duplicate entry");
