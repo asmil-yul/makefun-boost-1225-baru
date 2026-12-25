@@ -51,6 +51,12 @@ for (const id of EXPECTED_IDS) {
     process.exit(1);
   }
 }
+for (const id of seen) {
+  if (!EXPECTED_IDS.includes(id)) {
+    console.error(`FAIL: unexpected post id ${id} (not part of this edition)`);
+    process.exit(1);
+  }
+}
 
 console.log(
   `OK: ${posts.length} quote posts from @${ACCOUNT} for play code ${PLAY_CODE}`,
